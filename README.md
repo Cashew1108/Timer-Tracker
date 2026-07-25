@@ -1,6 +1,6 @@
 <img width="1920" height="100" alt="Image" src="https://github.com/user-attachments/assets/08d6d7b4-c917-4009-9d3f-dc6758c6aa3b" />
 # Timer-Tracker
-This is a timer tracker that I use for personal purpouses. Tracks time in milliseconds and converts to hours. Early stage model.
+This is a timer tracker that I use for personal purposes. Tracks time in milliseconds and converts to hours. Early stage model.
 
 Productivity Timer (Firmware) is only available as of June 29th 2026.
 Early Prototying of hardware has been implemented on 25th July 2026.
