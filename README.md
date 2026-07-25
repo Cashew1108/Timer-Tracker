@@ -1,3 +1,4 @@
+<img width="1920" height="100" alt="Image" src="https://github.com/user-attachments/assets/08d6d7b4-c917-4009-9d3f-dc6758c6aa3b" />
 # Timer-Tracker
 This is a timer tracker that I use for personal purpouses. Tracks time in seconds(for now). Early stage model.
 Productivity Timer (Firmware) is only available at this stage of development.
