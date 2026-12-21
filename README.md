@@ -40,14 +40,14 @@ The timer includes:
 - SSD1306 monochrome OLED display (used I2C interface)
 ## Future updates
 - [ ] Adding an idle mode for power savings
-- [ ] Adding an ON / OFF switch
+- [x] Adding an ON / OFF switch
 - [ ] Desoldering the LED from the arduino to decrease current usage and improve power savings
 - [ ] 3D printed case
-- [ ] Better buttons
-- [ ] Adding better debounce to the buttons
-- [ ] Optimizing the code to use leser memory
-- [ ] Battery level indicator
-- [ ] Low battery warning
+- [x] Better buttons
+- [x] Adding better debounce to the buttons
+- [x] Optimizing the code to use leser memory
+- [x] Battery level indicator
+- [x] Low battery warning
 - [ ] Moving to custom PCB and reducing form factor
 - [ ] adding a sideways rotary encoder for navigation instead of using 3 buttons
       
